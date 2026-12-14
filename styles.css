@@ -1,7 +1,8 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
+    background-image: linear-gradient(to top, #e6d7da, #F2E1E5, white );
+    background-attachment: fixed;
     color: #333333;
     margin: 0;
     padding: 0;
@@ -9,7 +10,6 @@ body {
 
 /* Header */
 header {
-    background-color: #ffffff;
     padding: 25px;
 }
 
@@ -28,44 +28,56 @@ header {
 }
 
 #myAddress {
-
+    font-style: normal;
+    line-height: 35px;
 }
 
 #myAddress h2 {
-
+    margin-bottom: 2px;
+    color: purple;
 }
 
 /* Navigation */
 .main-navigation {
-
+    text-align: center;
+    font-size: 25px;
+    padding: 8px;
 }
 
 .main-navigation a {
-
+    color: blue;
+    text-decoration: underline;
+    margin: 8px;
+    font-weight: bold;
 }
 
 .main-navigation a:hover {
-
+    color: magenta;
 }
 
 /* Main content */
 main {
-
+    margin: 30px auto;
+    width: 700px;
 }
 
 /* Sections */
 section {
-
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    background-color: white;
 }
 
 /* Section headings */
 .highlighted {
-
+    color: magenta;
 }
 
 /* Lists */
 ul {
-
+    line-height: 35px;
 }
 
 /* Tables */
@@ -78,5 +90,8 @@ table, td, th {
 
 /* Footer */
 footer {
-
+    color: red;
+    text-align: left;
+    padding: 5px;
+    margin-top: 5px;
 }
